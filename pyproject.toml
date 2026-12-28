@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "corent"
+version = "0.10.0"
+description = "Official Python SDK for Corent: one API for every AI model. Image, video, voice and text, with exact receipts and a price limit on every call."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Corent", email = "support@corent.tech" }]
+keywords = ["ai", "image-generation", "video-generation", "text-to-speech", "llm", "api", "corent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = ["httpx>=0.24"]
+
+[project.urls]
+Homepage = "https://corent.tech"
+Documentation = "https://corent.tech/docs/sdk/python"
+Repository = "https://github.com/corent-inc/corent-python"
+Changelog = "https://github.com/corent-inc/corent-python/blob/main/CHANGELOG.md"
+Issues = "https://github.com/corent-inc/corent-python/issues"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["corent"]
+
+[tool.hatch.build.targets.sdist]
+include = ["corent", "tests", "docs", "CHANGELOG.md", "LICENSE", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
