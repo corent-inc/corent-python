@@ -57,9 +57,9 @@ def done_image(call):
 
 
 def test_version_and_user_agent_are_0_7_0():
-    assert corent.__version__ == "0.10.0"
+    assert corent.__version__ == "0.11.0"
     c = Corent("co_live_test")
-    assert c._http.headers["User-Agent"] == "corent-python/0.10.0"
+    assert c._http.headers["User-Agent"] == "corent-python/0.11.0"
 
 
 def test_quality_and_max_cost_cents_go_out_and_tier_does_not_by_default():

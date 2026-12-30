@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.11.0 (2026-12-30)
 
 - `open_run_and_wait`: one call that waits for the finished result under your `max_cost_cents`. Calling again with the same `idempotency_key` never runs or charges twice.
 - `open_invocation_receipt` and `open_run_receipt`: what was allowed, held, charged and returned.

@@ -4,7 +4,7 @@ These methods run open models and media tools by id. The list is public, no key 
 
 ## Run one and wait
 
-`open_run_and_wait` is in the source here and ships in the next release after 0.10.0. On 0.10.0, use the two calls in the next section.
+`open_run_and_wait` needs 0.11.0 or later. On 0.10.0, use the two calls in the next section.
 
 ```python
 result = client.open_run_and_wait(

@@ -235,7 +235,7 @@ class Corent:
             timeout=timeout,
             headers={
                 "Authorization": f"Bearer {api_key}",
-                "User-Agent": "corent-python/0.10.0",
+                "User-Agent": "corent-python/0.11.0",
             },
         )
         self.images = _Images(self)

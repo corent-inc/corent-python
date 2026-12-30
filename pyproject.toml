@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "corent"
-version = "0.10.0"
+version = "0.11.0"
 description = "Official Python SDK for Corent: one API for every AI model. Image, video, voice and text, with exact receipts and a price limit on every call."
 readme = "README.md"
 license = "MIT"

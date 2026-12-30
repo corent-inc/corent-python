@@ -101,7 +101,7 @@ DONE = {
 
 
 def test_version_is_0_7_0():
-    assert corent.__version__ == "0.10.0"
+    assert corent.__version__ == "0.11.0"
 
 
 def test_plan_sends_the_brief_and_options_and_returns_typed_script_and_price():

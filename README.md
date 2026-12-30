@@ -142,7 +142,7 @@ mask = client.upload("mask.png")                                          # whit
 edited = client.images.edit(up.url, mask.url, "a red can instead of the blue one", max_cost_cents=30)
 ```
 
-An edit keeps every pixel outside the mask exactly as you sent it. If a tool could not use something you sent, such as the optional upscale `prompt`, the next release after 0.10.0 lists it in `unsupported_options`.
+An edit keeps every pixel outside the mask exactly as you sent it. If a tool could not use something you sent, such as the optional upscale `prompt`, the result lists it in `unsupported_options` (0.11.0 and later).
 
 ## Batches, webhooks and background jobs
 
@@ -187,7 +187,7 @@ admin.revoke_api_key(key.id)
 
 - **Finished work is never lost.** Images and videos run as jobs, so a dropped connection cannot lose a result you paid for.
 - **Retries cannot double-charge.** Paid calls carry an `Idempotency-Key`. Pass your own `idempotency_key` to make that survive a restart. Text calls are not retried after a network error.
-- **Waiting is handled.** Busy replies are retried after the time the API asks for. From the next release after 0.10.0, a key's own daily limit is raised at once, because waiting a few seconds would not help.
+- **Waiting is handled.** Busy replies are retried after the time the API asks for. From 0.11.0, a key's own daily limit is raised at once, because waiting a few seconds would not help.
 
 ## Errors
 
@@ -202,10 +202,10 @@ admin.revoke_api_key(key.id)
 
 ## Open models and tools
 
-Running open models by id, private workspace memory and receipts are covered in [docs/open-models.md](docs/open-models.md).
+Running open models by id, private workspace memory and receipts are covered in [docs/open-models.md](https://github.com/corent-inc/corent-python/blob/main/docs/open-models.md).
 
 ## Links
 
-[Docs](https://corent.tech/docs) · [Models](https://corent.tech/models) · [Pricing](https://corent.tech/pricing) · [JavaScript SDK](https://github.com/corent-inc/corent-js) · [MCP connector](https://github.com/corent-inc/corent-mcp) · [Changelog](CHANGELOG.md)
+[Docs](https://corent.tech/docs) · [Models](https://corent.tech/models) · [Pricing](https://corent.tech/pricing) · [JavaScript SDK](https://github.com/corent-inc/corent-js) · [MCP connector](https://github.com/corent-inc/corent-mcp) · [Changelog](https://github.com/corent-inc/corent-python/blob/main/CHANGELOG.md)
 
-Questions: [support@corent.tech](mailto:support@corent.tech). Security: see [SECURITY.md](SECURITY.md). Licensed under [MIT](LICENSE).
+Questions: [support@corent.tech](mailto:support@corent.tech). Security: see [SECURITY.md](https://github.com/corent-inc/corent-python/blob/main/SECURITY.md). Licensed under [MIT](https://github.com/corent-inc/corent-python/blob/main/LICENSE).
